@@ -1,0 +1,17 @@
+{
+    "state":  "running",
+    "updatedUtc":  "2026-12-08T20:18:08.6607186Z",
+    "frameCapturedUtc":  "2026-12-08T20:18:08.4973735Z",
+    "frameCapturedLocal":  "2026-12-08 20:18:08.497",
+    "frameAgeSeconds":  0.13,
+    "frameNumber":  585,
+    "captureWidth":  1600,
+    "captureHeight":  900,
+    "previewWidth":  640,
+    "previewHeight":  360,
+    "previewBytes":  23453,
+    "previewFile":  "frames/preview.jpg",
+    "cadenceSeconds":  2,
+    "staleAfterSeconds":  3,
+    "note":  "public mirror: screen pixels only, no audio, no keystrokes"
+}
